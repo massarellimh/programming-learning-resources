@@ -8,11 +8,15 @@ authors = [
 ]
 requires-python = ">=3.12"
 dependencies = [
+    "duckdb>=2.0.1",
     "imbalanced-learn>=0.14.2",
     "jupyter>=1.1.1",
     "matplotlib>=3.11.2",
     "numpy>=2.5.5",
     "pandas>=3.1.2",
+    "polars>=2.2.0",
+    "psutil>=7.2.2",
+    "pyarrow>=27.0.0",
     "scikit-learn>=1.10.0",
     "seaborn>=0.13.2",
 ]
